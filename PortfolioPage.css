@@ -1,0 +1,97 @@
+.logo {
+  display: block;
+  width: 70px;
+  height: auto;
+  margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    grid-column: span 12;
+    display: grid;
+}
+h1 {
+    justify-self: center;
+    margin: 0;
+    font-size: 6em;
+    font-family: "Anton", sans-serif;
+}
+
+main {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 10px;
+  grid-column: span 12;
+  display: grid;
+  text-align: left;
+    gap: 10px;
+    margin-left:250px;
+    margin-right:250px;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    column-gap: 20px;
+    row-gap: 20px;
+}
+
+main img {
+    width: auto;
+    height: auto;
+}
+
+h3 {
+    font-size: 3em;
+}
+
+/* Navigation */
+nav{
+justify-self: center;
+width: 100%;
+grid-column: span 12;
+align-self: center;
+display: box;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+nav li {
+    padding: 15px;
+    margin-right: 5px;
+    background:lightgrey;
+}
+nav li a {
+    color: Black;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: auto;
+    font-family: "Times New Roman", sans-serif;
+    white-space: nowrap;
+}
+nav li:hover {
+    background-color: darkgrey;
+}
+
+/* Footer */
+footer {
+    grid-column: span 12;
+    text-align: center;
+    padding: 20px;
+    background-color: lightgrey;
+    font-family:"abril-fatface", serif;
+    padding-top: 20px;
+}
+footer a {
+color: black;
+font-size: 100px;
+}
+footer a:hover {
+color: white;
+font-size: 150px;
+}

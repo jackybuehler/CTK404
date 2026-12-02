@@ -1,0 +1,85 @@
+.logo {
+  display: block;
+  width: 70px;
+  height: auto;
+  margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    grid-column: span 12;
+    display: grid;
+}
+h1 {
+    justify-self: center;
+    margin: 0;
+    font-size: 6em;
+    font-family: "Anton", sans-serif;
+}
+
+main {
+    grid-template-columns: 1fr 1fr 1fr;
+      padding-top: 50px;
+  grid-column: span 12;
+  display: grid;
+  text-align: left;
+  column-gap: 20px;
+  padding-left: 250px;
+  padding-right: 250px;
+  padding-bottom: 50px;
+}
+
+
+/* Navigation */
+nav{
+justify-self: end;
+grid-row: span 3;
+align-self: left;
+}
+nav ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+nav li {
+    padding: 15px;
+    margin-right: 5px;
+    background:lightgrey;
+}
+nav li a {
+    color: Black;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 200px;
+    font-family: "Times New Roman", sans-serif;
+    white-space: nowrap;
+}
+nav li:hover {
+    background-color: darkgrey;
+}
+
+/* Footer */
+footer {
+    grid-column: span 12;
+    text-align: center;
+    padding: 20px;
+    background-color: lightgrey;
+    font-family:"abril-fatface", serif;
+    padding-top: 20px;
+}
+footer a {
+color: black;
+font-size: 100px;
+}
+footer a:hover {
+color: white;
+font-size: 150px;
+}
